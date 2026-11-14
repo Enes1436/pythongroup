@@ -1,0 +1,33 @@
+import math
+
+class Shape:
+    def area(self):
+        pass
+
+class Circle(Shape):
+    def __init__(self, radius):
+        self.radius = radius
+
+    def area(self):
+        return math.pi * self.radius ** 2
+
+class Rectangle(Shape):
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+
+    def area(self):
+        return self.width * self.height
+
+class Triangle(Shape):
+    def __init__(self, height, base ):
+        self.height = height
+        self.base = base
+
+    def area(self):
+        return self.width*self.base /2
+
+circle = Circle(5)
+rectangle = Rectangle(4,6)
+triangle = Triangle(3,8)
+
